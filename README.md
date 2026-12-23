@@ -1,40 +1,97 @@
-### Hi, I'm Frankline Kipngetich 👋
+# Hi, I'm Frankline Kipngetich 👋
 
-**Software Engineer & CCNA-Certified Network Associate** with 7+ years of experience building enterprise Management Information Systems (MIS), desktop-to-hardware bridges, and secure Linux & campus network infrastructures.
+### Software Engineer | Enterprise Systems Developer | CCNA Certified
 
-- 🔭 Currently focused on **institutional ERP/MIS platforms, full-stack web architecture, and enterprise network automation**
-- 🛠️ Core stack: **Java (Spring Boot, JPA), React.js, HTMX, Electron.js, PostgreSQL, MSSQL & Linux**
-- 🌐 Cisco Certified: **CCNA — Enterprise Networking, Security & Automation** | **Switching, Routing & Wireless Essentials**
-- 📫 Reach me at **[keepngetichfrankline@gmail.com](mailto:keepngetichfrankline@gmail.com)**
+I am a software engineer and ICT professional with **7+ years of experience** designing, developing, deploying, and supporting enterprise software systems and IT infrastructure.
 
----
+My work focuses on building scalable **Management Information Systems (MIS), institutional ERP platforms, business applications, desktop integrations, and secure Linux-based infrastructure**.
 
-### Tech Stack & Infrastructure
+I enjoy solving real-world business and institutional challenges through software engineering, database architecture, systems integration, and network technologies.
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,js,react,redux,electron,php,postgres,mysql,linux,nginx,git,github&theme=dark" alt="Tech Stack" />
-</p>
-
-| Domain | Technologies & Protocols |
-| :--- | :--- |
-| **Backend & Desktop** | Java, Spring Boot, JPA, PHP, Electron.js (ZKBio & DSLR peripheral bridges) |
-| **Frontend & Reporting** | React.js, Redux Toolkit, HTMX, Jaspersoft Reporting |
-| **Databases & APIs** | PostgreSQL, Microsoft SQL Server (Stored Procedures), MariaDB, OData V4, Africa's Talking (USSD/SMS) |
-| **Networking & Servers** | Linux Administration, Nginx Reverse Proxy & Load Balancing, VLANs, HSRP, WLC, Network Automation |
+- 🔭 **Currently working on:** Enterprise MIS/ERP platforms, business automation, POS systems, and network management solutions.
+- 💻 **Software Engineering:** Java, Spring Boot, Spring WebFlux, React, HTMX, Electron.js and PHP.
+- 🗄️ **Database Engineering:** PostgreSQL, Microsoft SQL Server, MySQL and MariaDB.
+- 🌐 **Infrastructure:** Linux administration, Nginx, Docker, enterprise networking and network automation.
+- 📊 **Reporting & Integration:** JasperReports, REST APIs, OData V4, M-Pesa and USSD/SMS integrations.
+- 🎓 **Certification:** Cisco CCNA — Enterprise Networking, Security and Automation.
+- 📫 **Email:** [keepngetichfrankline@gmail.com](mailto\:keepngetichfrankline@gmail.com)
 
 ---
 
-### Featured Systems & Focus Areas
+## 🛠️ Technology Stack
 
-- **Institutional MIS & Academic ERP** — Full-stack student data, examination, and financial workflow modules built on Spring Boot, React.js, HTMX, and enterprise SQL databases.
-- **Hardware & Biometric Desktop Bridges** — Cross-platform Electron.js interfaces connecting web MIS platforms to ZKBio biometric scanners and Nikon imaging peripherals.
-- **High-Availability Linux & Campus Networks** — Production Nginx reverse-proxy clusters paired with segmented VLAN, HSRP, and wireless LAN architectures.
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,spring,js,react,redux,electron,php,postgres,mysql,linux,nginx,docker,git,github&theme=dark](https://skillicons.dev/icons?i=java,spring,js,react,redux,electron,php,postgres,mysql,linux,nginx,docker,git,github\&theme=dark)" alt="Technology Stack"/> \</p>
+
+| Engineering Domain      | Technologies                                       |
+| ----------------------- | -------------------------------------------------- |
+| Backend Engineering     | Java, Spring Boot, Spring WebFlux, PHP             |
+| Frontend Engineering    | React.js, Redux Toolkit, HTMX, JavaScript          |
+| Desktop Applications    | Electron.js, Java                                  |
+| Database Engineering    | PostgreSQL, Microsoft SQL Server, MySQL, MariaDB   |
+| Reporting & Analytics   | JasperReports, SQL reporting                       |
+| API & Integration       | REST APIs, OData V4, M-Pesa, Africa's Talking      |
+| Infrastructure & DevOps | Linux, Nginx, Docker, Git                          |
+| Enterprise Networking   | VLANs, HSRP, Routing, Switching, Wireless LAN, WLC |
 
 ---
 
-### GitHub Overview
+## 🚀 Featured Engineering Areas
 
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Okinboxme&show_icons=true&theme=tokyonight&hide_border=true" alt="Okinboxme GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Okinboxme&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+### 1. Enterprise MIS & Institutional ERP
+
+Developing integrated institutional management platforms covering student administration, admissions, finance, invoicing, receipting, examinations, human resources, payroll, and reporting.
+
+**Technologies:** Java, Spring Boot, WebFlux, React, HTMX, PostgreSQL and Microsoft SQL Server.
+
+### 2. Business Applications & POS Systems
+
+Designing business applications for point-of-sale operations, inventory management, payments, customer management, and reporting.
+
+**Technologies:** Java, Electron.js, React, PostgreSQL, SQLite and PHP.
+
+### 3. Hardware & Desktop Integration
+
+Building desktop-to-web integration solutions connecting business applications with external hardware and peripheral devices, including biometric and imaging equipment.
+
+**Technologies:** Electron.js, JavaScript, Java and REST APIs.
+
+### 4. Linux Infrastructure & Enterprise Networking
+
+Deploying and maintaining Linux servers, reverse proxies, application infrastructure, secure networks, and enterprise connectivity solutions.
+
+**Technologies:** Linux, Nginx, Docker, Cisco networking, VLANs, HSRP and wireless infrastructure.
+
+---
+
+## 🏢 Engineering & Innovation
+
+### OGBIK Labs
+
+Exploring and developing practical software solutions focused on business automation, enterprise applications, POS systems, network management, and AI-powered productivity tools.
+
+**Website:** [https://ogbik.co.ke](https://ogbik.co.ke)
+
+---
+
+## 📜 Professional Certification
+
+**Cisco Certified Network Associate (CCNA)**
+
+- Enterprise Networking, Security and Automation
+- Switching, Routing and Wireless Essentials
+
+---
+
+## 📊 GitHub Overview
+
+\<p align="left">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Okinboxme&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Okinboxme\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics"/>
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Okinboxme&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Okinboxme\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/>
+\</p>
+
+---
+
+### 💡 Engineering Philosophy
+
+*Build practical solutions. Engineer for reliability. Automate intelligently. Keep learning.*
+
