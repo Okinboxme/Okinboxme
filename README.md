@@ -4,7 +4,7 @@
 
 I am a software engineer and ICT professional with **7+ years of experience** designing, developing, deploying, and supporting enterprise software systems and IT infrastructure.
 
-My work focuses on building scalable **Management Information Systems (MIS), institutional ERP platforms, business applications, desktop integrations, and secure Linux-based infrastructure**.
+My expertise lies in building scalable **Management Information Systems (MIS), institutional ERP platforms, business applications, desktop integrations, and secure Linux-based infrastructure**.
 
 I enjoy solving real-world business and institutional challenges through software engineering, database architecture, systems integration, and network technologies.
 
@@ -15,12 +15,15 @@ I enjoy solving real-world business and institutional challenges through softwar
 - 📊 **Reporting & Integration:** JasperReports, REST APIs, OData V4, M-Pesa and USSD/SMS integrations.
 - 🎓 **Certification:** Cisco CCNA — Enterprise Networking, Security and Automation.
 - 📫 **Email:** [keepngetichfrankline@gmail.com](mailto\:keepngetichfrankline@gmail.com)
+- 🌍 **Engineering & Innovation:** [OGBIK Labs](https://ogbik.co.ke)
 
 ---
 
 ## 🛠️ Technology Stack
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=java,spring,js,react,redux,electron,php,postgres,mysql,linux,nginx,docker,git,github&theme=dark](https://skillicons.dev/icons?i=java,spring,js,react,redux,electron,php,postgres,mysql,linux,nginx,docker,git,github\&theme=dark)" alt="Technology Stack"/> \</p>
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,js,react,redux,electron,php,postgres,mysql,linux,nginx,docker,git,github&theme=dark](https://skillicons.dev/icons?i=java,spring,js,react,redux,electron,php,postgres,mysql,linux,nginx,docker,git,github\&theme=dark)" alt="Technology Stack"/>
+\</p>
 
 | Engineering Domain      | Technologies                                       |
 | ----------------------- | -------------------------------------------------- |
@@ -28,7 +31,7 @@ I enjoy solving real-world business and institutional challenges through softwar
 | Frontend Engineering    | React.js, Redux Toolkit, HTMX, JavaScript          |
 | Desktop Applications    | Electron.js, Java                                  |
 | Database Engineering    | PostgreSQL, Microsoft SQL Server, MySQL, MariaDB   |
-| Reporting & Analytics   | JasperReports, SQL reporting                       |
+| Reporting & Analytics   | JasperReports, SQL Reporting                       |
 | API & Integration       | REST APIs, OData V4, M-Pesa, Africa's Talking      |
 | Infrastructure & DevOps | Linux, Nginx, Docker, Git                          |
 | Enterprise Networking   | VLANs, HSRP, Routing, Switching, Wireless LAN, WLC |
@@ -41,7 +44,7 @@ I enjoy solving real-world business and institutional challenges through softwar
 
 Developing integrated institutional management platforms covering student administration, admissions, finance, invoicing, receipting, examinations, human resources, payroll, and reporting.
 
-**Technologies:** Java, Spring Boot, WebFlux, React, HTMX, PostgreSQL and Microsoft SQL Server.
+**Technologies:** Java, Spring Boot, Spring WebFlux, React, HTMX, PostgreSQL and Microsoft SQL Server.
 
 ### 2. Business Applications & POS Systems
 
@@ -67,7 +70,13 @@ Deploying and maintaining Linux servers, reverse proxies, application infrastruc
 
 ### OGBIK Labs
 
-Exploring and developing practical software solutions focused on business automation, enterprise applications, POS systems, network management, and AI-powered productivity tools.
+Exploring and developing practical software solutions focused on:
+
+- Business automation and enterprise applications.
+- POS and inventory management systems.
+- Network management and monitoring.
+- AI-powered productivity tools.
+- Custom software engineering and systems integration.
 
 **Website:** [https://ogbik.co.ke](https://ogbik.co.ke)
 
@@ -75,25 +84,32 @@ Exploring and developing practical software solutions focused on business automa
 
 ## 📜 Professional Certification
 
-**Cisco Certified Network Associate (CCNA)**
+### Cisco Certified Network Associate (CCNA)
 
-- Enterprise Networking, Security and Automation
-- Switching, Routing and Wireless Essentials
+- Enterprise Networking, Security and Automation.
+- Switching, Routing and Wireless Essentials.
+- Enterprise network infrastructure and troubleshooting.
 
 ---
+
 ## 📊 GitHub Overview
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Okinboxme&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Okinboxme&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Okinboxme&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Okinboxme\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Statistics"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Okinboxme&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Okinboxme\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/> \</p>
 
-<p align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Okinboxme&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
-</p>
+\<p align="center">   \<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Okinboxme&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Okinboxme\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak"/> \</p>
+
+---
+
+## 🤝 Let's Connect
+
+I am interested in collaborating on open-source projects, enterprise software development, systems integration, infrastructure engineering, and innovative technology solutions.
+
+- 📧 Email: [keepngetichfrankline@gmail.com](mailto\:keepngetichfrankline@gmail.com)
+- 🌐 Website: [OGBIK Labs](https://ogbik.co.ke)
+- 💻 GitHub: [@Okinboxme](https://github.com/Okinboxme)
+
 ---
 
 ### 💡 Engineering Philosophy
 
 *Build practical solutions. Engineer for reliability. Automate intelligently. Keep learning.*
-
