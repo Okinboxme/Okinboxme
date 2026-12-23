@@ -81,14 +81,16 @@ Exploring and developing practical software solutions focused on business automa
 - Switching, Routing and Wireless Essentials
 
 ---
-
 ## 📊 GitHub Overview
 
-\<p align="left">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Okinboxme&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Okinboxme\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Statistics"/>
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Okinboxme&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Okinboxme\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most Used Languages"/>
-\</p>
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Okinboxme&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Okinboxme&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
 
+<p align="center">
+  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Okinboxme&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+</p>
 ---
 
 ### 💡 Engineering Philosophy
